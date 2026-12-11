@@ -2,7 +2,7 @@
 
 This is NotAZebra, the creator of this website.
 
-![Thumnail picture](Thumnail.png)
+![Thumnail picture](Barcelona/Thumnail.png)
 
 ## What is this webiste about?
 - This website is all about Barcelona's most famous football club : **Barcelona FC**
