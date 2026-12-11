@@ -1,3 +1,13 @@
+
 body{
-    background-color:#617cac;
+    background: 
+    linear-gradient(rgba(0,0,0,0.8),rgba(0,0,0,0.8)),
+    url(images/barca-back.webp) ,
+    center,
+    no-repeat,
+    fixed;
+    color: aliceblue;
+}
+[id]{
+  scroll-margin-top: 20vh; 
 }
