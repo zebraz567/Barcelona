@@ -18,8 +18,8 @@ This is NotAZebra, the creator of this website.
 
 ## Credits :
 - Most of the informations were taken from the following websites: 
-                            - https://en.wikipedia.org/wiki/FC_Barcelona    (Wiki)
-                            - https://www.fcbarcelona.com/en/               (Official website)
+- https://en.wikipedia.org/wiki/FC_Barcelona    (Wiki)
+- https://www.fcbarcelona.com/en/               (Official website)
 
 ## THANKS FOR VISITING MY WEBSITE!!!                            
 
