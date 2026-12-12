@@ -12,6 +12,10 @@ body{
   scroll-margin-top: 20vh; 
 }
 
+li{
+  width:fit-content;
+}
+
 .p1:hover::after{
   content:"1";
   position: fixed;
