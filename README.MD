@@ -9,6 +9,7 @@ This is NotAZebra, the creator of this website.
 - It also has my own chosen selected best lineup of the history!
 - It provdies us all the names of the GOATS who have played in this club!!
 - Most importantantly it has a brief about the club's history and lore
+- (NEW) Added my own new feature where u can see the palyer's jersey number after u hover over their names
 
 ## Tools and languages used?
 - I used HTML , CSS and VS code to make this website!!!!(also a cup of coffee)

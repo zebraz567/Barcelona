@@ -11,3 +11,101 @@ body{
 [id]{
   scroll-margin-top: 20vh; 
 }
+
+.p1:hover::after{
+  content:"1";
+  position: fixed;
+  top:50%;
+  left:50%;
+  transform: translate(-50%,-50%);
+  font-size: 700px;
+  opacity:0.5;
+  width:fit-content;
+    animation: blackfadde linear both;
+    pointer-events:none;
+
+}
+.p13:hover::after{
+  content:"13";
+  position: fixed;
+  top:50%;
+  left:50%;
+  transform: translate(-50%,-50%);
+  font-size: 700px;
+  opacity:0.5;
+  width:fit-content;
+    animation: blackfadde 2s linear both;
+    pointer-events:none;
+
+}
+.p25:hover::after,
+.p2:hover::after,
+.p3:hover::after,
+.p5:hover::after,
+.p12:hover::after,
+.p15:hover::after,
+.p18:hover::after,
+.p23:hover::after,
+.p24:hover::after,
+.p4:hover::after,
+.p6:hover::after,
+.p7:hover::after,
+.p8:hover::after,
+.p16:hover::after,
+.p20:hover::after,
+.p21:hover::after,
+.p22:hover::after,
+.p9:hover::after,
+.p10:hover::after,
+.p11:hover::after,
+.p14:hover::after,
+.p17:hover::after,
+.p19:hover::after,
+.p27:hover::after,
+.p29:hover::after{
+  position:fixed;
+  top:50%;
+  left:50%;
+  transform:translate(-50%,-50%);
+  font-size:700px;
+  opacity:0.5;
+  width:fit-content;
+  animation: blackfadde 2s linear both;
+  pointer-events:none;
+}
+.p25:hover::after{content:"25";}
+.p2:hover::after{content:"2";}
+.p3:hover::after{content:"3";}
+.p5:hover::after{content:"5";}
+.p12:hover::after{content:"12";}
+.p15:hover::after{content:"15";}
+.p18:hover::after{content:"18";}
+.p23:hover::after{content:"23";}
+.p24:hover::after{content:"24";}
+.p4:hover::after{content:"4";}
+.p6:hover::after{content:"6";}
+.p7:hover::after{content:"7";}
+.p8:hover::after{content:"8";}
+.p16:hover::after{content:"16";}
+.p20:hover::after{content:"20";}
+.p21:hover::after{content:"21";}
+.p22:hover::after{content:"22";}
+.p22:hover::after{content:"22";}
+
+.p9:hover::after{content:"9";}
+.p10:hover::after{content:"10";}
+.p11:hover::after{content:"11";}
+.p14:hover::after{content:"14";}
+.p17:hover::after{content:"17";}
+.p19:hover::after{content:"19";}
+.p27:hover::after{content:"27";}
+.p29:hover::after{content:"29";}
+
+
+@keyframes blackfadde {
+    0%   { opacity: 0.3; }
+    30%  { opacity: 0.1; }
+    70%  { opacity: 0.1; }
+    100% { opacity: 0.3; }
+}
+
